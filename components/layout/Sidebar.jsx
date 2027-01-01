@@ -12,7 +12,6 @@ import {
   Briefcase,
   Code,
   Layers,
-  FileText,
   Mail,
   Download,
   Menu,
@@ -30,7 +29,6 @@ const navItems = [
   { name: "Skills", href: "#skills", icon: Code },
   { name: "Badges", href: "#badges", icon: ShieldCheck },
   { name: "Certifications", href: "#certifications", icon: Award },
-  { name: "Blog", href: "#blog", icon: FileText },
   { name: "Contact", href: "#contact", icon: Mail },
 ];
 
