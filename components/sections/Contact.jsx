@@ -86,7 +86,7 @@ export function Contact() {
         >
           <form 
             onSubmit={handleSubmit}
-            className="flex flex-col gap-4 p-8 rounded-3xl bg-secondary/30 border border-border shadow-xl"
+            className="flex flex-col gap-4 p-8 rounded-3xl glass-panel"
           >
             <div className="flex flex-col gap-2">
               <label htmlFor="name" className="text-sm font-medium text-muted-foreground ml-1">Name</label>

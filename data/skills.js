@@ -1,18 +1,26 @@
 export const skills = [
   {
-    category: "Programming Languages",
-    items: ["C", "Java", "Python", "HTML", "CSS", "Javascript"]
+    category: "LLMs & Agents",
+    items: ["Prompt Engineering", "Tool Calling", "LangGraph", "Agent Memory", "RAG", "Gemini API"],
   },
   {
-    category: "Libraries / Frameworks",
-    items: ["Scikit-Learn", "Pandas", "Numpy", "Matplotlib", "Bootstrap", "Tailwind", "Flask", "Express.js"]
+    category: "Retrieval & Vector Search",
+    items: ["Embeddings", "Semantic Search", "Qdrant", "Chunking Strategies", "Precision@K Evaluation"],
   },
   {
-    category: "Tools / Platforms",
-    items: ["Github", "Vercel", "Netlify", "nmap", "john the ripper", "hashcat", "wireshark", "Linux", "Bash"]
+    category: "Backend & Databases",
+    items: ["Python", "FastAPI", "Flask", "Node.js", "REST APIs", "SQL", "PostgreSQL", "Redis"],
   },
   {
-    category: "Databases",
-    items: ["SQL", "MongoDB", "Supabase", "Neon", "Firebase"]
-  }
+    category: "ML & Data Science",
+    items: ["Scikit-learn", "Pandas", "NumPy", "PyTorch"],
+  },
+  {
+    category: "Frontend & Languages",
+    items: ["React.js", "Next.js", "TypeScript", "JavaScript", "Java", "C++"],
+  },
+  {
+    category: "DevOps & Testing",
+    items: ["Docker", "GitHub Actions (CI)", "Pytest", "Git", "Linux"],
+  },
 ];
