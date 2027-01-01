@@ -2,7 +2,7 @@
 
 A high-end, production-grade professional developer portfolio designed to showcase engineering expertise, AI/ML projects, and full-stack development skills. Built with a focus on performance, accessibility, and modern aesthetics.
 
-🚀 **Live Demo:** [https://tanmayjain-portfolio.vercel.app](https://tanmayjain-portfolio.vercel.app)
+🚀 **Live Demo:** [https://tanmay-jains-portfolio.vercel.app/](https://tanmay-jains-portfolio.vercel.app/)
 
 ---
 
